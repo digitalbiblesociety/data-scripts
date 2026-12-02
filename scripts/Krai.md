@@ -1,5 +1,6 @@
 ---
 script: Krai
+abbr_short: kc
 unicode_pdf: "https://www.unicode.org/charts/PDF/U16D40.pdf"
 name: Kirat Rai
 family: South Asian

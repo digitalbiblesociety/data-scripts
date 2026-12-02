@@ -1,5 +1,7 @@
 ---
 script: Berf
+abbr_short: bf
+unicode_pdf: "https://www.unicode.org/charts/PDF/U16EA0.pdf"
 name: Beria Erfe
 family: African
 type: alphabet

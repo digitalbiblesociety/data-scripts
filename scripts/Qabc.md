@@ -7,6 +7,7 @@ type: abugida
 requires_font: false
 unicode: false
 direction: ltr
+direction_notes: "LTR (left-to-right)"
 fonts:
   - name: "Noto Sans Newa"
     url: "https://fonts.google.com/noto/specimen/Noto+Sans+Newa"

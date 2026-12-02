@@ -1,5 +1,7 @@
 ---
 script: Tols
+abbr_short: ls
+unicode_pdf: "https://www.unicode.org/charts/PDF/U11DB0.pdf"
 name: Tolong Siki
 family: South Asian
 type: alphabet

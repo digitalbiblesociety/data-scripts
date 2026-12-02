@@ -1,6 +1,7 @@
 ---
 script: Hans
 abbr_short: hs
+unicode_pdf: "https://www.unicode.org/charts/PDF/U4E00.pdf"
 name: Han (Simplified variant)
 family: East Asian
 type: logo-syllabary

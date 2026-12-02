@@ -1,5 +1,7 @@
 ---
 script: Sidt
+abbr_short: dt
+unicode_pdf: "https://www.unicode.org/charts/PDF/U10940.pdf"
 name: Sidetic
 family: unspecified
 type: alphabet

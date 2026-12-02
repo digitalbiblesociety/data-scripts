@@ -15,6 +15,10 @@ baseline: centered
 ligatures: unspecified
 direction: ltr
 direction_notes: other
+fonts:
+  - name: "Noto Serif Khitan Small Script"
+    url: "https://fonts.google.com/noto/specimen/Noto+Serif+Khitan+Small+Script"
+    provider: "Google Fonts"
 translations:
   - translation_iso: ara
     name: خط خيتان الصغير
