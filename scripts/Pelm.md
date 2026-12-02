@@ -1,5 +1,6 @@
 ---
 script: Pelm
+abbr_short: pm
 name: Proto-Elamite
 family: Middle Eastern
 type: logo-syllabary

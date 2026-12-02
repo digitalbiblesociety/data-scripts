@@ -1,5 +1,6 @@
 ---
 script: Vith
+abbr_short: vt
 unicode_pdf: "https://www.unicode.org/charts/PDF/U10570.pdf"
 name: Vithkuqi
 family: European
@@ -18,6 +19,13 @@ baseline: bottom
 ligatures: unspecified
 direction: ltr
 direction_notes: LTR (left-to-right)
+fonts:
+  - name: "Noto Sans Vithkuqi"
+    url: "https://fonts.google.com/noto/specimen/Noto+Sans+Vithkuqi"
+    provider: "Google Fonts"
+  - name: "Noto Serif Vithkuqi"
+    url: "https://fonts.google.com/noto/specimen/Noto+Serif+Vithkuqi"
+    provider: "Google Fonts"
 translations:
   - translation_iso: ara
     name: أبجدية فيثكوكي

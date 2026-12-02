@@ -1,5 +1,6 @@
 ---
 script: Sogd
+abbr_short: gd
 unicode_pdf: "https://www.unicode.org/charts/PDF/U10F30.pdf"
 name: Sogdian
 family: Middle Eastern
@@ -18,6 +19,10 @@ baseline: bottom
 ligatures: unspecified
 direction: rtl
 direction_notes: RTL (right-to-left)
+fonts:
+  - name: "Noto Sans Sogdian"
+    url: "https://fonts.google.com/noto/specimen/Noto+Sans+Sogdian"
+    provider: "Google Fonts"
 translations:
   - translation_iso: ara
     name: أبجدية صغدية

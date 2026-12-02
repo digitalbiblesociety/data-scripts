@@ -1,5 +1,6 @@
 ---
 script: Nand
+abbr_short: nd
 unicode_pdf: "https://www.unicode.org/charts/PDF/U119A0.pdf"
 name: Nandinagari
 family: South Asian
@@ -18,6 +19,10 @@ baseline: unspecified
 ligatures: unspecified
 direction: ltr
 direction_notes: LTR (left-to-right)
+fonts:
+  - name: "Noto Sans Nandinagari"
+    url: "https://fonts.google.com/noto/specimen/Noto+Sans+Nandinagari"
+    provider: "Google Fonts"
 translations:
   - translation_iso: ara
     name: نانديناغاري

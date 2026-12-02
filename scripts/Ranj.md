@@ -1,5 +1,6 @@
 ---
 script: Ranj
+abbr_short: aj
 name: Ranjana
 family: South Asian
 type: abugida

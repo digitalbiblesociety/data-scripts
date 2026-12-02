@@ -1,5 +1,6 @@
 ---
 script: Hntl
+abbr_short: nt
 name: Han (Traditional variant) with Latin (alias for Hant + Latn)
 family: East Asian
 type: logo-syllabary

@@ -1,5 +1,6 @@
 ---
 script: Rohg
+abbr_short: rg
 unicode_pdf: "https://www.unicode.org/charts/PDF/U10D00.pdf"
 name: Hanifi Rohingya
 family: Mainland Southeast Asian
@@ -18,6 +19,10 @@ baseline: bottom
 ligatures: unspecified
 direction: rtl
 direction_notes: RTL (right-to-left)
+fonts:
+  - name: "Noto Sans Hanifi Rohingya"
+    url: "https://fonts.google.com/noto/specimen/Noto+Sans+Hanifi+Rohingya"
+    provider: "Google Fonts"
 translations:
   - translation_iso: ara
     name: الخط الحنيفي

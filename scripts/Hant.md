@@ -1,6 +1,7 @@
 ---
 script: Hant
 abbr_short: ht
+unicode_pdf: "https://www.unicode.org/charts/PDF/U4E00.pdf"
 name: Han (Traditional variant)
 family: East Asian
 type: logo-syllabary

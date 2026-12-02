@@ -14,7 +14,7 @@ status: Current
 baseline: unspecified
 ligatures: unspecified
 direction: ltr
-direction_notes: unspecified
+direction_notes: "LTR (left-to-right)"
 fonts:
   - name: "Noto Sans Multani"
     url: "https://fonts.google.com/noto/specimen/Noto+Sans+Multani"

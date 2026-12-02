@@ -1,5 +1,6 @@
 ---
 script: Wcho
+abbr_short: wc
 unicode_pdf: "https://www.unicode.org/charts/PDF/U1E2C0.pdf"
 name: Wancho
 family: South Asian
@@ -18,6 +19,10 @@ baseline: bottom
 ligatures: unspecified
 direction: ltr
 direction_notes: LTR (left-to-right)
+fonts:
+  - name: "Noto Sans Wancho"
+    url: "https://fonts.google.com/noto/specimen/Noto+Sans+Wancho"
+    provider: "Google Fonts"
 translations:
   - translation_iso: ara
     name: وانتشو

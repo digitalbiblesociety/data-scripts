@@ -14,7 +14,7 @@ status: Historical
 baseline: unspecified
 ligatures: unspecified
 direction: ltr
-direction_notes: unspecified
+direction_notes: "LTR (left-to-right)"
 fonts:
   - name: "Noto Sans Bhaiksuki"
     url: "https://fonts.google.com/noto/specimen/Noto+Sans+Bhaiksuki"

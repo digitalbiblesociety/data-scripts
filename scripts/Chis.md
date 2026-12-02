@@ -1,5 +1,6 @@
 ---
 script: Chis
+abbr_short: is
 name: Chisoi
 family: South Asian
 type: alphabet

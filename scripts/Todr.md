@@ -1,5 +1,6 @@
 ---
 script: Todr
+abbr_short: dr
 unicode_pdf: "https://www.unicode.org/charts/PDF/U105C0.pdf"
 name: Todhri
 family: European
@@ -18,6 +19,10 @@ baseline: bottom
 ligatures: unspecified
 direction: ltr
 direction_notes: LTR (left-to-right)
+fonts:
+  - name: "Noto Serif Todhri"
+    url: "https://fonts.google.com/noto/specimen/Noto+Serif+Todhri"
+    provider: "Google Fonts"
 translations:
   - translation_iso: ara
     name: خط تودري

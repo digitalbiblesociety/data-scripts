@@ -1,5 +1,6 @@
 ---
 script: Psin
+abbr_short: pn
 name: Proto-Sinaitic
 family: African
 type: logo-syllabary

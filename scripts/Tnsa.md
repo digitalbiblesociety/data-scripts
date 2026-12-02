@@ -1,5 +1,6 @@
 ---
 script: Tnsa
+abbr_short: tj
 unicode_pdf: "https://www.unicode.org/charts/PDF/U16A70.pdf"
 name: Tangsa
 family: South Asian
@@ -18,6 +19,10 @@ baseline: unspecified
 ligatures: unspecified
 direction: ltr
 direction_notes: LTR (left-to-right)
+fonts:
+  - name: "Noto Sans Tangsa"
+    url: "https://fonts.google.com/noto/specimen/Noto+Sans+Tangsa"
+    provider: "Google Fonts"
 translations:
   - translation_iso: ara
     name: خط تانغسا

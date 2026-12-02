@@ -1,5 +1,6 @@
 ---
 script: Hmnp
+abbr_short: hp
 unicode_pdf: "https://www.unicode.org/charts/PDF/U1E100.pdf"
 name: Nyiakeng Puachue Hmong
 family: unspecified
@@ -18,6 +19,10 @@ baseline: bottom
 ligatures: unspecified
 direction: ltr
 direction_notes: LTR (left-to-right)
+fonts:
+  - name: "Noto Serif NP Hmong"
+    url: "https://fonts.google.com/noto/specimen/Noto+Serif+NP+Hmong"
+    provider: "Google Fonts"
 translations:
   - translation_iso: ara
     name: نياكينغ بواتشوي همونغ

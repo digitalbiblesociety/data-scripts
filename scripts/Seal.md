@@ -1,5 +1,7 @@
 ---
 script: Seal
+abbr_short: ea
+unicode_pdf: "https://www.unicode.org/charts/PDF/U3D000.pdf"
 name: (Small) Seal
 family: East Asian
 type: logo-syllabary

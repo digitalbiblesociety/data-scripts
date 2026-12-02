@@ -1,5 +1,7 @@
 ---
 script: Cpmn
+abbr_short: cm
+unicode_pdf: "https://www.unicode.org/charts/PDF/U12F90.pdf"
 name: Cypro-Minoan
 family: European
 type: syllabary
@@ -17,6 +19,10 @@ baseline: unspecified
 ligatures: unspecified
 direction: ltr
 direction_notes: LTR (left-to-right)
+fonts:
+  - name: "Noto Sans Cypro Minoan"
+    url: "https://fonts.google.com/noto/specimen/Noto+Sans+Cypro+Minoan"
+    provider: "Google Fonts"
 translations:
   - translation_iso: ara
     name: مقطعية قبرصية مينوية

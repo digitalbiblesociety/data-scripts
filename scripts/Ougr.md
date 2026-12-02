@@ -1,5 +1,6 @@
 ---
 script: Ougr
+abbr_short: ou
 unicode_pdf: "https://www.unicode.org/charts/PDF/U10F70.pdf"
 name: Old Uyghur
 family: Central Asian
@@ -18,6 +19,10 @@ baseline: unspecified
 ligatures: unspecified
 direction: rtl
 direction_notes: RTL (right-to-left)
+fonts:
+  - name: "Noto Serif Old Uyghur"
+    url: "https://fonts.google.com/noto/specimen/Noto+Serif+Old+Uyghur"
+    provider: "Google Fonts"
 translations:
   - translation_iso: ara
     name: أبجدية أويغورية قديمة

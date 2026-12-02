@@ -16,6 +16,10 @@ baseline: bottom
 ligatures: unspecified
 direction: ltr
 direction_notes: "LTR (left-to-right)"
+fonts:
+  - name: "Noto Sans Linear A"
+    url: "https://fonts.google.com/noto/specimen/Noto+Sans+Linear+A"
+    provider: "Google Fonts"
 translations:
   - translation_iso: ara
     name: نظام خطي أ

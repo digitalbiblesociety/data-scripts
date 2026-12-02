@@ -1,5 +1,6 @@
 ---
 script: Yezi
+abbr_short: yz
 unicode_pdf: "https://www.unicode.org/charts/PDF/U10E80.pdf"
 name: Yezidi
 family: Middle Eastern
@@ -18,6 +19,10 @@ baseline: unspecified
 ligatures: unspecified
 direction: rtl
 direction_notes: RTL (right-to-left)
+fonts:
+  - name: "Noto Serif Yezidi"
+    url: "https://fonts.google.com/noto/specimen/Noto+Serif+Yezidi"
+    provider: "Google Fonts"
 translations:
   - translation_iso: ara
     name: كتابة يزيدية

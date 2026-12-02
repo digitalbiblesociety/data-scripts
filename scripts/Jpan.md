@@ -1,6 +1,7 @@
 ---
 script: Jpan
 abbr_short: jp
+unicode_pdf: "https://www.unicode.org/charts/PDF/U3040.pdf"
 name: Japanese (alias for Han + Hiragana + Katakana)
 family: East Asian
 type: logo-syllabary

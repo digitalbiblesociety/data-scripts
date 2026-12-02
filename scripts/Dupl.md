@@ -18,6 +18,10 @@ baseline: bottom
 ligatures: unspecified
 direction: ltr
 direction_notes: "LTR (left-to-right)"
+fonts:
+  - name: "Noto Sans Duployan"
+    url: "https://fonts.google.com/noto/specimen/Noto+Sans+Duployan"
+    provider: "Google Fonts"
 languages:
   - chn
   - deu

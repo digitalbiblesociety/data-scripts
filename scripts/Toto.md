@@ -1,5 +1,6 @@
 ---
 script: Toto
+abbr_short: ot
 unicode_pdf: "https://www.unicode.org/charts/PDF/U1E290.pdf"
 name: Toto
 family: South Asian
@@ -18,6 +19,10 @@ baseline: bottom
 ligatures: unspecified
 direction: ltr
 direction_notes: LTR (left-to-right)
+fonts:
+  - name: "Noto Serif Toto"
+    url: "https://fonts.google.com/noto/specimen/Noto+Serif+Toto"
+    provider: "Google Fonts"
 translations:
   - translation_iso: ara
     name: خط توتو

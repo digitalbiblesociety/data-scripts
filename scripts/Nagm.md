@@ -1,5 +1,6 @@
 ---
 script: Nagm
+abbr_short: nm
 unicode_pdf: "https://www.unicode.org/charts/PDF/U1E4D0.pdf"
 name: Nag Mundari
 family: South Asian
@@ -18,6 +19,10 @@ baseline: bottom
 ligatures: unspecified
 direction: ltr
 direction_notes: LTR (left-to-right)
+fonts:
+  - name: "Noto Sans Nag Mundari"
+    url: "https://fonts.google.com/noto/specimen/Noto+Sans+Nag+Mundari"
+    provider: "Google Fonts"
 translations:
   - translation_iso: ara
     name: ناغ موندري

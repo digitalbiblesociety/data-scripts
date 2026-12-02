@@ -1,5 +1,6 @@
 ---
 script: Shui
+abbr_short: ui
 name: Shuishu
 family: East Asian
 type: logo-syllabary

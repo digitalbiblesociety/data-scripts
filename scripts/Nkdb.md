@@ -1,5 +1,6 @@
 ---
 script: Nkdb
+abbr_short: db
 name: Naxi Dongba
 family: East Asian
 type: unspecified
@@ -15,7 +16,7 @@ split_graphs: false
 status: Current
 baseline: unspecified
 ligatures: unspecified
-direction: unspecified
+direction: ltr
 direction_notes: UNSPECIFIED
 translations:
   - translation_iso: ara

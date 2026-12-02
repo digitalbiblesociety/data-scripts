@@ -1,6 +1,7 @@
 ---
 script: Kore
 abbr_short: ko
+unicode_pdf: "https://www.unicode.org/charts/PDF/UAC00.pdf"
 name: Korean (alias for Hangul + Han)
 family: East Asian
 type: logo-syllabary

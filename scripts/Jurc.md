@@ -1,6 +1,7 @@
 ---
 script: Jurc
 abbr_short: ju
+unicode_pdf: "https://www.unicode.org/charts/PDF/U18E00.pdf"
 name: Jurchen
 family: East Asian
 type: logo-syllabary

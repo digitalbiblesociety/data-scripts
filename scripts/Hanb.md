@@ -1,6 +1,7 @@
 ---
 script: Hanb
 abbr_short: hb
+unicode_pdf: "https://www.unicode.org/charts/PDF/U3100.pdf"
 name: Han with Bopomofo (alias for Han + Bopomofo)
 family: East Asian
 type: logo-syllabary
@@ -16,7 +17,7 @@ status: Current
 baseline: unspecified
 ligatures: none
 direction: ltr
-direction_notes: unspecified
+direction_notes: "LTR (left-to-right)"
 fonts:
   - name: "Noto Sans TC"
     url: "https://fonts.google.com/noto/specimen/Noto+Sans+TC"

@@ -1,5 +1,6 @@
 ---
 script: Elym
+abbr_short: em
 unicode_pdf: "https://www.unicode.org/charts/PDF/U10FE0.pdf"
 name: Elymaic
 family: Middle Eastern
@@ -18,6 +19,10 @@ baseline: unspecified
 ligatures: unspecified
 direction: rtl
 direction_notes: RTL (right-to-left)
+fonts:
+  - name: "Noto Sans Elymaic"
+    url: "https://fonts.google.com/noto/specimen/Noto+Sans+Elymaic"
+    provider: "Google Fonts"
 translations:
   - translation_iso: ara
     name: أبجدية إيليمائية

@@ -7,6 +7,7 @@ type: abugida
 requires_font: false
 unicode: false
 direction: ltr
+direction_notes: "LTR (left-to-right)"
 fonts:
   - name: "Sorang Sompeng Regular"
     url: "https://www.unicode.org/udhr/d/udhr_srb.html"
