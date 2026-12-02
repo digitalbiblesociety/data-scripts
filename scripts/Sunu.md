@@ -1,5 +1,6 @@
 ---
 script: Sunu
+abbr_short: uu
 unicode_pdf: "https://www.unicode.org/charts/PDF/U11BC0.pdf"
 name: Sunuwar
 family: South Asian
@@ -18,6 +19,10 @@ baseline: hanging
 ligatures: unspecified
 direction: ltr
 direction_notes: LTR (left-to-right)
+fonts:
+  - name: "Noto Sans Sunuwar"
+    url: "https://fonts.google.com/noto/specimen/Noto+Sans+Sunuwar"
+    provider: "Google Fonts"
 translations:
   - translation_iso: ara
     name: خط سونوار

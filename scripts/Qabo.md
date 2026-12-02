@@ -13,7 +13,7 @@ status: Current
 baseline: unspecified
 ligatures: unspecified
 direction: ltr
-direction_notes: unspecified
+direction_notes: "LTR (left-to-right)"
 translations:
   - translation_iso: ara
     name: خط دونغبا الناشي

@@ -1,5 +1,6 @@
 ---
 script: Kawi
+abbr_short: aw
 unicode_pdf: "https://www.unicode.org/charts/PDF/U11F00.pdf"
 name: Kawi
 family: Mainland Southeast Asian
@@ -18,6 +19,10 @@ baseline: unspecified
 ligatures: unspecified
 direction: ltr
 direction_notes: LTR (left-to-right)
+fonts:
+  - name: "Noto Sans Kawi"
+    url: "https://fonts.google.com/noto/specimen/Noto+Sans+Kawi"
+    provider: "Google Fonts"
 translations:
   - translation_iso: ara
     name: نص كاوي

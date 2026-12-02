@@ -19,6 +19,10 @@ baseline: hanging
 ligatures: required
 direction: ltr
 direction_notes: "LTR (left-to-right)"
+fonts:
+  - name: "Noto Sans Gunjala Gondi"
+    url: "https://fonts.google.com/noto/specimen/Noto+Sans+Gunjala+Gondi"
+    provider: "Google Fonts"
 languages:
   - wsg
 translations:

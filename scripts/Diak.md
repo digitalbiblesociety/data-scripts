@@ -1,5 +1,6 @@
 ---
 script: Diak
+abbr_short: di
 unicode_pdf: "https://www.unicode.org/charts/PDF/U11900.pdf"
 name: Dives Akuru
 family: South Asian
@@ -18,6 +19,10 @@ baseline: unspecified
 ligatures: unspecified
 direction: ltr
 direction_notes: LTR (left-to-right)
+fonts:
+  - name: "Noto Serif Dives Akuru"
+    url: "https://fonts.google.com/noto/specimen/Noto+Serif+Dives+Akuru"
+    provider: "Google Fonts"
 translations:
   - translation_iso: ara
     name: ديهفس أكورو

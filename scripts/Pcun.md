@@ -1,5 +1,7 @@
 ---
 script: Pcun
+abbr_short: pc
+unicode_pdf: "https://www.unicode.org/charts/PDF/U12550.pdf"
 name: Proto-Cuneiform
 family: Middle Eastern
 type: logo-syllabary
@@ -15,7 +17,7 @@ split_graphs: false
 status: Historical
 baseline: unspecified
 ligatures: unspecified
-direction: unspecified
+direction: ltr
 direction_notes: UNSPECIFIED
 translations:
   - translation_iso: ara

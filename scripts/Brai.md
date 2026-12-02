@@ -20,6 +20,10 @@ ligatures: unspecified
 direction: ltr
 direction_notes: "LTR (left-to-right)"
 sample: "⠓⠑⠇⠇⠕"
+fonts:
+  - name: "Noto Sans Symbols 2"
+    url: "https://fonts.google.com/noto/specimen/Noto+Sans+Symbols+2"
+    provider: "Google Fonts"
 languages:
   - afr
   - aln

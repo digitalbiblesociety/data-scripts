@@ -18,7 +18,7 @@ status: Current
 baseline: bottom
 ligatures: optional
 direction: ltr
-direction_notes: unspecified
+direction_notes: "LTR (left-to-right)"
 fonts:
   - name: "Noto Sans Tifinagh"
     url: "https://fonts.google.com/noto/specimen/Noto+Sans+Tifinagh"

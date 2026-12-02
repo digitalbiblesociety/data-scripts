@@ -1,5 +1,6 @@
 ---
 script: Chrs
+abbr_short: cb
 unicode_pdf: "https://www.unicode.org/charts/PDF/U10FB0.pdf"
 name: Chorasmian
 family: Middle Eastern
@@ -18,6 +19,10 @@ baseline: bottom
 ligatures: unspecified
 direction: rtl
 direction_notes: RTL (right-to-left)
+fonts:
+  - name: "Noto Sans Chorasmian"
+    url: "https://fonts.google.com/noto/specimen/Noto+Sans+Chorasmian"
+    provider: "Google Fonts"
 translations:
   - translation_iso: ara
     name: أبجدية خوارزمية

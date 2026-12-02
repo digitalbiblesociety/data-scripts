@@ -1,6 +1,7 @@
 ---
 script: Jamo
 abbr_short: jm
+unicode_pdf: "https://www.unicode.org/charts/PDF/U1100.pdf"
 name: Jamo (alias for Jamo subset of Hangul)
 family: East Asian
 type: featural
@@ -16,7 +17,7 @@ status: Current
 baseline: unspecified
 ligatures: unspecified
 direction: ltr
-direction_notes: unspecified
+direction_notes: "LTR (left-to-right)"
 fonts:
   - name: "Noto Sans KR"
     url: "https://fonts.google.com/noto/specimen/Noto+Sans+KR"
